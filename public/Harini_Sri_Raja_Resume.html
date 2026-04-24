@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Harini Sri Raja - Resume</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-size: 10.5pt;
+    color: #1a1a1a;
+    background: #fff;
+    line-height: 1.45;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 28px 32px;
+  }
+  /* Header */
+  .header { text-align: center; margin-bottom: 14px; border-bottom: 2px solid #1a1a1a; padding-bottom: 12px; }
+  .header h1 { font-size: 22pt; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #0f0f0f; }
+  .contact-line { font-size: 9.5pt; color: #333; margin-top: 5px; }
+  .contact-line a { color: #1a1a1a; text-decoration: none; }
+  .contact-line span { margin: 0 6px; color: #888; }
+
+  /* Sections */
+  .section { margin-bottom: 14px; }
+  .section-title {
+    font-size: 10.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #0f0f0f;
+    border-bottom: 1.5px solid #1a1a1a;
+    padding-bottom: 3px;
+    margin-bottom: 9px;
+  }
+
+  /* Summary */
+  .summary p { font-size: 10pt; color: #333; }
+
+  /* Skills */
+  .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; }
+  .skill-row { font-size: 10pt; color: #333; }
+  .skill-row strong { color: #0f0f0f; }
+
+  /* Experience / Projects */
+  .entry { margin-bottom: 11px; }
+  .entry-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
+  .entry-title { font-weight: 700; font-size: 10.5pt; color: #0f0f0f; }
+  .entry-org { font-weight: 600; font-size: 10pt; color: #222; font-style: italic; }
+  .entry-date { font-size: 9.5pt; color: #444; white-space: nowrap; }
+  .entry-subtitle { font-size: 9.5pt; color: #444; margin-bottom: 4px; }
+  .entry ul { padding-left: 16px; }
+  .entry ul li { font-size: 10pt; color: #333; margin-bottom: 2px; }
+  .tech-stack { font-size: 9.5pt; color: #444; margin-top: 4px; }
+  .tech-stack strong { color: #222; }
+
+  /* Education */
+  .edu-entry { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+  .edu-left .edu-degree { font-weight: 700; font-size: 10pt; color: #0f0f0f; }
+  .edu-left .edu-inst { font-size: 9.5pt; color: #444; }
+  .edu-right { text-align: right; }
+  .edu-right .edu-score { font-weight: 700; font-size: 10pt; color: #222; }
+  .edu-right .edu-year { font-size: 9.5pt; color: #555; }
+
+  /* Certifications as inline chips */
+  .certs { display: flex; flex-wrap: wrap; gap: 5px 14px; }
+  .cert { font-size: 9.5pt; color: #333; }
+
+  /* Co-curricular */
+  .cocu li { font-size: 10pt; color: #333; margin-bottom: 2px; }
+
+  @media print {
+    body { padding: 18px 24px; }
+    @page { margin: 0.5in; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<div class="header">
+  <h1>Harini Sri Raja</h1>
+  <div class="contact-line">
+    9360651637
+    <span>|</span>
+    <a href="mailto:harinisriraja@gmail.com">harinisriraja@gmail.com</a>
+    <span>|</span>
+    <a href="https://www.linkedin.com/in/harini-sri-314h34777/">linkedin.com/in/harini-sri-314h34777</a>
+    <span>|</span>
+    <a href="https://github.com/harini07104">github.com/harini07104</a>
+    <span>|</span>
+    Chennai, India
+  </div>
+</div>
+
+<!-- ====== SUMMARY ====== -->
+<div class="section summary">
+  <div class="section-title">Professional Summary</div>
+  <p>
+    Final Year B.Tech Information Technology student at Velammal Engineering College with strong academic performance (CGPA: 8.41) and hands-on experience in full-stack web development and data science. Developed a machine learning-based medical diagnostic web application during a Data Science internship. Proficient in Python, Java, SQL, React.js, and data analysis tools including Power BI and Excel. Seeking an entry-level Data Analyst or Data Scientist role to leverage technical skills and drive data-informed decisions.
+  </p>
+</div>
+
+<!-- ====== SKILLS ====== -->
+<div class="section">
+  <div class="section-title">Technical Skills</div>
+  <div class="skills-grid">
+    <div class="skill-row"><strong>Languages:</strong> Python, Java, JavaScript, SQL, HTML, CSS</div>
+    <div class="skill-row"><strong>Data &amp; Analytics:</strong> Power BI, Excel, Tableau, MySQL, Firebase</div>
+    <div class="skill-row"><strong>ML / AI:</strong> TensorFlow, OpenCV, CNN, Data Preprocessing</div>
+    <div class="skill-row"><strong>Frameworks:</strong> React.js, Spring Boot, Flask</div>
+    <div class="skill-row"><strong>Tools:</strong> Git, GitHub, VS Code, IntelliJ IDEA</div>
+    <div class="skill-row"><strong>Concepts:</strong> Machine Learning, REST APIs, SDLC, OOP</div>
+  </div>
+</div>
+
+<!-- ====== EXPERIENCE ====== -->
+<div class="section">
+  <div class="section-title">Experience</div>
+  <div class="entry">
+    <div class="entry-header">
+      <div>
+        <div class="entry-title">Data Science Intern</div>
+        <div class="entry-org">Virtual Tech Services &mdash; Remote</div>
+      </div>
+      <div class="entry-date">Dec 2024</div>
+    </div>
+    <ul>
+      <li>Developed a brain tumor prediction web application using Convolutional Neural Networks (CNN) achieving high classification accuracy on MRI scan data.</li>
+      <li>Performed end-to-end data preprocessing, model training, and evaluation using Python, TensorFlow, and OpenCV.</li>
+      <li>Deployed the ML model as a Flask-based full-stack web application supporting real-time image upload and AI-powered diagnostic report generation.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ====== PROJECTS ====== -->
+<div class="section">
+  <div class="section-title">Projects</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">React Spring Expense Tracker</div>
+    </div>
+    <ul>
+      <li>Built a full-stack expense management application enabling users to track income/expenses with real-time transaction history and financial summaries.</li>
+      <li>Implemented RESTful APIs using Java Spring Boot with a MySQL database and an interactive React.js frontend.</li>
+    </ul>
+    <div class="tech-stack"><strong>Technologies:</strong> React.js, Java Spring Boot, MySQL, REST API</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Smart PG Finder &amp; Management System</div>
+    </div>
+    <ul>
+      <li>Engineered a web-based PG recommendation platform enabling students to filter accommodations by budget, gender, location, transport access, and flood risk.</li>
+      <li>Implemented dynamic filtering and MySQL-backed data management for 200+ PG listings.</li>
+    </ul>
+    <div class="tech-stack"><strong>Technologies:</strong> HTML, CSS, JavaScript, MySQL</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Brain Tumor Detection Web Application</div>
+    </div>
+    <ul>
+      <li>Designed and trained a CNN model using TensorFlow for multi-class brain tumor classification from MRI scans.</li>
+      <li>Built a Flask-based full-stack web application supporting image upload, real-time AI inference, and auto-generated diagnostic reports.</li>
+    </ul>
+    <div class="tech-stack"><strong>Technologies:</strong> Python, TensorFlow, OpenCV, Flask, JavaScript, HTML/CSS</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-title">Farmer to Market Supply Chain Web Application</div>
+    </div>
+    <ul>
+      <li>Developed a secure agricultural transaction platform using Firebase Realtime Database with cryptographic data encryption to ensure tamper-proof supply chain records.</li>
+    </ul>
+    <div class="tech-stack"><strong>Technologies:</strong> JavaScript, Firebase, HTML/CSS, Cryptography</div>
+  </div>
+</div>
+
+<!-- ====== EDUCATION ====== -->
+<div class="section">
+  <div class="section-title">Education</div>
+
+  <div class="edu-entry">
+    <div class="edu-left">
+      <div class="edu-degree">B.Tech — Information Technology</div>
+      <div class="edu-inst">Velammal Engineering College, Chennai</div>
+    </div>
+    <div class="edu-right">
+      <div class="edu-score">CGPA: 8.41</div>
+      <div class="edu-year">2022 – 2026</div>
+    </div>
+  </div>
+
+  <div class="edu-entry">
+    <div class="edu-left">
+      <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
+      <div class="edu-inst">Velankanni Matric. Hr. Sec. School</div>
+    </div>
+    <div class="edu-right">
+      <div class="edu-score">87.33%</div>
+      <div class="edu-year">May 2022</div>
+    </div>
+  </div>
+
+  <div class="edu-entry">
+    <div class="edu-left">
+      <div class="edu-degree">Secondary School Leaving Certificate (SSLC)</div>
+      <div class="edu-inst">Velankanni Matric. Hr. Sec. School</div>
+    </div>
+    <div class="edu-right">
+      <div class="edu-score">81.20%</div>
+      <div class="edu-year">May 2020</div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== CERTIFICATIONS ====== -->
+<div class="section">
+  <div class="section-title">Certifications</div>
+  <div class="certs">
+    <div class="cert">Google AI Essentials — Coursera (Jan 2025)</div>
+    <div class="cert">Data Science Tools — IBM (Apr 2024)</div>
+    <div class="cert">Oracle Cloud Infrastructure — Oracle University (Jan 2025)</div>
+    <div class="cert">Computer Organization &amp; Architecture — Udemy (Nov 2023)</div>
+    <div class="cert">Power BI &amp; Tableau Workshop — Imarticus Learning</div>
+  </div>
+</div>
+
+<!-- ====== CO-CURRICULAR ====== -->
+<div class="section">
+  <div class="section-title">Co-Curricular Activities</div>
+  <ul class="cocu">
+    <li>Participated in Kratos'24 — SRM Easwari Engineering College (National Level Technical Symposium)</li>
+    <li>Participated in Electra'2K24 — Sri Sairam Institute of Technology</li>
+    <li>Participated in Blockathon'24 — Velammal Engineering College</li>
+  </ul>
+</div>
+
+</body>
+</html>
